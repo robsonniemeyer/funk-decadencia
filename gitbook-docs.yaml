@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Funk Decadência
+  structure:
+    - type: space
+      key: funk-decadencia
+      title: Funk Decadência
+      path: funk-decadencia
+      default: true
+      content:
+        directory: /
